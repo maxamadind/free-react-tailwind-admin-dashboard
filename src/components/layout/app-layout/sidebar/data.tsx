@@ -10,42 +10,15 @@ import {
 import type { NavItem } from "./types";
 
 export const navItems: NavItem[] = [
-  {
-    icon: <LayoutGridIcon />,
-    name: "Portal",
-    path: "/#portal",
-  },
-  {
-    icon: <ListIcon />,
-    name: "Inbox",
-    path: "/#inbox",
-  },
-  {
-    icon: <CalendarIcon />,
-    name: "Bookings",
-    path: "/#bookings",
-  },
-  {
-    icon: <PageIcon />,
-    name: "Chat",
-    path: "/#chat",
-  },
-  {
-    icon: <PieChartIcon />,
-    name: "Voices",
-    path: "/#voices",
-  },
-  {
-    icon: <BoxIcon />,
-    name: "XL",
-    path: "/#xl",
-  },
-  {
-    icon: <PluginIcon />,
-    name: "Pricing",
-    path: "/#pricing",
-  },
+  { icon: <LayoutGridIcon />, key: "Portal", path: "/#portal" },
+  { icon: <ListIcon />, key: "Inbox", path: "/#inbox" },
+  { icon: <CalendarIcon />, key: "Bookings", path: "/#bookings" },
+  { icon: <PageIcon />, key: "Chat", path: "/#chat" },
+  { icon: <PieChartIcon />, key: "Voices", path: "/#voices" },
+  { icon: <BoxIcon />, key: "XL", path: "/#xl" },
+  { icon: <PluginIcon />, key: "Pricing", path: "/#pricing" },
 ];
 
 export const othersItems: NavItem[] = [];
+
 export const supportItems: NavItem[] = [];
