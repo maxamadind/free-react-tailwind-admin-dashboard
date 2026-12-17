@@ -88,12 +88,12 @@ export default function EcommercePage() {
         title="Call In Cue System | AI Phone Receptionist and Client Portal"
         description="Call In Cue answers your phone with Mya and Sofia, captures transcripts and booking requests, and lets your staff confirm every booking. Call 343-800-7674."
       />
-      <div className="space-y-6 text-gray-800">
+      <div className="space-y-6 text-gray-800"><nav aria-label="Start here" className="grid gap-2 rounded-2xl border border-blue-100 bg-blue-50 p-3 text-sm font-semibold text-gray-800 sm:grid-cols-3"><a href="tel:+13438007674" className="rounded-xl bg-white p-3">1. Call Mya: 343-800-7674</a><a href="#inbox" className="rounded-xl bg-white p-3">2. See the portal sample</a><a href="#pricing" className="rounded-xl bg-white p-3">3. Choose a plan</a></nav>
         <section id="portal" className="scroll-mt-24 overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm">
           <div className="grid gap-8 p-6 md:p-10 xl:grid-cols-2">
             <div>
               <span className="inline-flex items-center rounded-full bg-blue-50 px-3 py-1 text-xs font-bold uppercase tracking-widest text-blue-700">
-                Call In Cue System · Client portal
+                Start here · What Call In Cue is
               </span>
               <h1 className="mt-4 text-4xl font-bold leading-tight text-gray-900 md:text-5xl">
                 Every call answered. Every booking in cue.
@@ -105,8 +105,8 @@ export default function EcommercePage() {
                 <a href={PHONE_LINK} className="inline-flex items-center rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700">
                   Call {PHONE_DISPLAY}
                 </a>
-                <a href="#pricing" className="inline-flex items-center rounded-xl border border-gray-300 bg-white px-5 py-3 text-sm font-semibold text-gray-800 transition hover:bg-gray-50">
-                  See pricing
+                <a href="#inbox" className="inline-flex items-center rounded-xl border border-gray-300 bg-white px-5 py-3 text-sm font-semibold text-gray-800 transition hover:bg-gray-50">
+                  See the portal sample
                 </a>
               </div>
               <p className="mt-4 text-sm text-gray-500">
