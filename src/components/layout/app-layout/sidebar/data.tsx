@@ -5,7 +5,7 @@ import {
   ListIcon,
   PageIcon,
   PieChartIcon,
-  PlugInIcon,
+  PluginIcon,
 } from "@/icons";
 import type { NavItem } from "./types";
 
@@ -41,7 +41,7 @@ export const navItems: NavItem[] = [
     path: "/#xl",
   },
   {
-    icon: <PlugInIcon />,
+    icon: <PluginIcon />,
     name: "Pricing",
     path: "/#pricing",
   },
