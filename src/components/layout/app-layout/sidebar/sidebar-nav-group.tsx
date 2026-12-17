@@ -28,7 +28,7 @@ export default function SidebarNavGroup({
   pathname,
   onToggleSubmenu,
 }: SidebarNavGroupProps) {
-  const t = useTranslations("sidebar");
+  const t = useTranslations("sidebar");  if (items.length === 0) return null;
 
   return (
     <SidebarGroup className="p-0">
