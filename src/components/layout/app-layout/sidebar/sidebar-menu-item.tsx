@@ -73,7 +73,7 @@ export default function SidebarMenuItem({
                     : "menu-dropdown-badge-inactive",
                 )}
               >
-                {t("badges.new")}
+                New
               </span>
             )}
             {showContent && (
