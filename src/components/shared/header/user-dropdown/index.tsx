@@ -44,8 +44,8 @@ export default function UserDropdown() {
   return (
     <DropdownMenu open={isOpen} onOpenChange={setIsOpen}>
       <DropdownMenuTrigger className="dropdown-toggle flex items-center text-gray-700 dark:text-gray-400">
-        <span className="me-3 h-11 w-11 overflow-hidden rounded-lg">
-          <img src="/images/user/owner.png" alt="User" className="size-11" />
+        <span className="me-3 flex h-11 w-11 items-center justify-center rounded-lg bg-blue-600 text-base font-bold text-white">
+          G
         </span>
 
         <span className="me-1 block text-sm font-medium">Guled</span>
@@ -64,7 +64,7 @@ export default function UserDropdown() {
             Guled
           </span>
           <span className="mt-0.5 block text-xs text-gray-500 dark:text-gray-400">
-            randomuser@pimjo.com
+            hello@canbuildpro.com
           </span>
         </div>
 
