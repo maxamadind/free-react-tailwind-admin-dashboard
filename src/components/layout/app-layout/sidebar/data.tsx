@@ -48,3 +48,4 @@ export const navItems: NavItem[] = [
 ];
 
 export const othersItems: NavItem[] = [];
+export const supportItems: NavItem[] = [];
