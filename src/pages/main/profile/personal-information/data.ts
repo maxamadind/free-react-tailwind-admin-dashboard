@@ -1,15 +1,15 @@
 import type { PersonalInfo } from "./types";
 
 export const defaultPersonalInfo: PersonalInfo = {
-  avatarUrl: "/images/user/user-01.jpg",
+  avatarUrl: "/images/logo/logo-icon.svg",
   fullName: "Guled",
-  role: "Team Manager",
-  location: "Leeds, United Kingdom",
-  firstName: "Emirhan",
-  lastName: "Boruch",
-  email: "randomuser@pimjo.com",
-  phone: "+09 363 398 46",
-  bio: "Team Manager",
+  role: "Owner",
+  location: "Canada",
+  firstName: "Guled",
+  lastName: "",
+  email: "hello@canbuildpro.com",
+  phone: "343-800-7674",
+  bio: "Call In Cue",
   socialLinks: {
     facebook: "",
     x: "",
