@@ -4,7 +4,7 @@ import {
   CollapsibleTrigger,
 } from "@/components/ui/collapsible";
 import { SidebarMenuItem as UiSidebarMenuItem } from "@/components/ui/sidebar";
-import { useTranslations } from "@/i18n";
+
 import { ChevronDownIcon } from "@/icons";
 import { cn } from "@/utils";
 import { Link } from "react-router";
@@ -26,7 +26,7 @@ export default function SidebarMenuItem({
   pathname,
   onToggle,
 }: SidebarMenuItemProps) {
-  const t = useTranslations("sidebar");
+
 
   const hasSubItems = Boolean(nav.subItems?.length);
   const hasActiveChild = Boolean(
@@ -62,7 +62,7 @@ export default function SidebarMenuItem({
               {nav.icon}
             </span>
             {showContent && (
-              <span className="menu-item-text">{t(`items.${nav.key}`)}</span>
+              <span className="menu-item-text">{nav.key}</span>
             )}
             {nav.new && showContent && (
               <span
@@ -121,7 +121,7 @@ export default function SidebarMenuItem({
               {nav.icon}
             </span>
             {showContent && (
-              <span className="menu-item-text">{t(`items.${nav.key}`)}</span>
+              <span className="menu-item-text">{nav.key}</span>
             )}
           </Link>
         )
