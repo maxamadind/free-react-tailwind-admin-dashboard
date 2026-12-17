@@ -48,7 +48,7 @@ export default function UserDropdown() {
           <img src="/images/user/owner.png" alt="User" className="size-11" />
         </span>
 
-        <span className="me-1 block text-sm font-medium">Musharof</span>
+        <span className="me-1 block text-sm font-medium">Guled</span>
 
         <ChevronDownIcon
           className={cn(
