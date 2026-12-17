@@ -2,7 +2,7 @@ import type { PersonalInfo } from "./types";
 
 export const defaultPersonalInfo: PersonalInfo = {
   avatarUrl: "/images/user/user-01.jpg",
-  fullName: "Musharof Chowdhury",
+  fullName: "Guled",
   role: "Team Manager",
   location: "Leeds, United Kingdom",
   firstName: "Emirhan",
